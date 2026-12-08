@@ -1,7 +1,7 @@
 {
   "_comment": "optionGroups is empty on purpose: the SnappFood page lists no sizes, crusts or toppings. Add groups here and reference them from item.options to enable choices.",
   "meta": {
-    "version": "2026-11-21",
+    "version": "2026-12-08",
     "restaurant": {
       "name": "HEGGE",
       "nameFa": "هگه",
@@ -32,8 +32,8 @@
     "source": {
       "name": "SnappFood",
       "url": "https://snappfood.ir/restaurant/menu/%D9%81%D8%B3%D8%AA_%D9%81%D9%88%D8%AF_%D9%87%DA%AF%D9%87-r-44eojj/",
-      "capturedAt": "2026-11-21",
-      "note": "Prices in Toman, copied from the saved SnappFood page. Update when prices change."
+      "capturedAt": "2026-12-08",
+      "note": "Prices in Toman are SnappFood list prices. SnappFood's temporary discounts (10% on 15 items on the capture date) are not applied. Update when prices change."
     },
     "images": {
       "small": "/200x201/",
@@ -151,6 +151,18 @@
       "price": 590000,
       "emoji": "•",
       "image": "https://cdn.snappfood.ir/200x201/cdn/49/72/38/product_image/vendor/9220ef58dbe175ae.jpg",
+      "options": [],
+      "allowNote": true
+    },
+    {
+      "id": "sf-38188131",
+      "sku": "38188131",
+      "category": "pizza",
+      "name": "پیتزا پپرونی",
+      "description": "سس مخصوص، قارچ، 200 گرم پپرونی 80 درصد، زیتون فلفل دلمه ای، خمیر دست ساز پیتزا، پنیر، سس مخصوص",
+      "price": 860000,
+      "emoji": "•",
+      "image": "https://cdn.snappfood.ir/200x201/cdn/49/72/38/product_image/vendor/20e217a3bd9d3be5.jpg",
       "options": [],
       "allowNote": true
     },
@@ -352,7 +364,7 @@
       "category": "hot-sandwich",
       "name": "ساندویچ فلافل با قارچ و پنیر",
       "description": "6 قرص فلافل، قارچ، کاهو، گوجه، خیارشور، پنیر موزارلا، نان باگت، سس مخصوص",
-      "price": 260000,
+      "price": 300000,
       "emoji": "•",
       "image": "",
       "options": [],
@@ -424,7 +436,7 @@
       "category": "hot-sandwich",
       "name": "ساندویچ فلافل",
       "description": "6 قرص فلافل، کاهو، گوجه، خیارشور، نان باگت، سس مخصوص",
-      "price": 200000,
+      "price": 230000,
       "emoji": "•",
       "image": "",
       "options": [],
